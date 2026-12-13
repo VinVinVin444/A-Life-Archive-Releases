@@ -1,6 +1,6 @@
 # Privacy Policy
 
-Last updated: 2026-09-13
+Last updated: 2026-12-13
 
 ## Local data
 
@@ -17,6 +17,7 @@ The activation code entered in the settings interface is used for the activation
 - When the user downloads a cover from a URL, the plugin requests that URL from the selected image host.
 - A remote Banner URL configured by the user is loaded from that host.
 - Search commands open the selected external search provider in the browser.
+- Opening Banner wallpaper management retrieves its asset catalog from GitHub. Downloading a wallpaper retrieves the selected image and saves it locally. These requests do not upload vault contents.
 
 Those third-party services process requests under their own privacy policies.
 
